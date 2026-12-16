@@ -60,12 +60,12 @@ st.download_button(
         )
         
 st.subheader("Brochure")
-st.image("onemediaflyer.png")
-with open("onemediaflyer.png", "rb") as file:
+st.image("onemedia_flyer_new.png")
+with open("onemedia_flyer_new.png", "rb") as file:
     st.download_button(
     label="Download image",
     data=file,
-    file_name="onemediaflyer.png",
+    file_name="onemedia_flyer_new.png",
     mime="image/png",
     width="stretch"
 )    
