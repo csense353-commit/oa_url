@@ -60,12 +60,12 @@ vcf_content = (
         )
         
 st.subheader("Brochure")
-st.image("main_brochure.png")
-with open("main_brochure.png", "rb") as file:
+st.image("onemediaflyer.png")
+with open("onemediaflyer.png", "rb") as file:
     st.download_button(
     label="Download image",
     data=file,
-    file_name="main_brochure.png",
+    file_name="onemediaflyer.png",
     mime="image/png",
     width="stretch"
 )    
