@@ -32,45 +32,20 @@ st.markdown(
 )
 
 st.set_page_config(
-    page_title="OneAqua URL",
-    page_icon="💧",
+    page_title="OneMedia URL",
+    page_icon="💹",
     layout="wide",
     initial_sidebar_state="expanded",  # "auto", "expanded", or "collapsed"
 )
 
-st.title("Welcome to OneAqua!")
-col1,col2=st.columns(2)
-with col1:
-    st.subheader("Brochure")
-    st.image("main_brochure.png")
-    with open("main_brochure.png", "rb") as file:
-        st.download_button(
-            label="Download image",
-            data=file,
-            file_name="main_brochure.png",
-            mime="image/png",
-            width="stretch"
-        )    
-
-with col2:
-    st.subheader("Digital Card")
-    st.image("Card.png")
-    cc1,cc2=st.columns(2)
-    with cc2:
-        with open("Card.png", "rb") as file:
-            st.download_button(
-                label="Download image",
-                data=file,
-                file_name="Card.png",
-                mime="image/png"
-            )    
-    with cc1:
-        vcf_content = (
+st.title("Welcome to OneMedia!")
+st.subheader("Digital Card")
+vcf_content = (
             "BEGIN:VCARD\r\n"
             "VERSION:3.0\r\n"
             f"N:Hussain;Rayan;;;\r\n"
             f"FN:Rayan\r\n"
-            f"ORG:OneAqua Enterprises\r\n"
+            f"ORG:OneMedia - OneOrigin Technologies\r\n"
             f"TEL;TYPE=CELL:7022419214\r\n"
             f"EMAIL;TYPE=PREF,INTERNET:8971170224\r\n"
             "END:VCARD\r\n"
@@ -78,9 +53,19 @@ with col2:
         st.download_button(
             label="Download Contact",
             data=vcf_content.encode("utf-8"),
-            file_name=f"{'oneaqua_contact'}.vcf",
+            file_name=f"{'onemedia_contact'}.vcf",
             mime="text/vcard",
             width="stretch",
             type="primary"
         )
         
+st.subheader("Brochure")
+st.image("main_brochure.png")
+with open("main_brochure.png", "rb") as file:
+    st.download_button(
+    label="Download image",
+    data=file,
+    file_name="main_brochure.png",
+    mime="image/png",
+    width="stretch"
+)    
