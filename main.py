@@ -50,7 +50,7 @@ vcf_content = (
             f"EMAIL;TYPE=PREF,INTERNET:8971170224\r\n"
             "END:VCARD\r\n"
         )
-        st.download_button(
+st.download_button(
             label="Download Contact",
             data=vcf_content.encode("utf-8"),
             file_name=f"{'onemedia_contact'}.vcf",
